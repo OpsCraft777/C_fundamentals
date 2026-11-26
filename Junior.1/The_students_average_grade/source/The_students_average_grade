@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+	float grade1 = 0;
+	float grade2 = 0;
+	float grade3 = 0;
+	float grade4 = 0;
+	float average = 0;
+	
+	printf("Enter 4 grades of the student\n");
+	scanf("%f %f %f %f",&grade1, &grade2, &grade3, &grade4);
+	
+	average = (grade1 + grade2 + grade3 + grade4) / 4;
+
+	printf("The average grade of the student is: %.2f\n", average);
+	
+	return 0;
+}
